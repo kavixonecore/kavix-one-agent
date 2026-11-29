@@ -9,3 +9,6 @@ dist/
 bun.lock
 bun.lockb
 tests/__tmp*
+
+# Claude Code settings: local to each machine, never committed
+.claude/*settings*.json
